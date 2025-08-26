@@ -1,0 +1,2 @@
+# Waray-Translator-
+Wt
